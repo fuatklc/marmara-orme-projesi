@@ -1,4 +1,4 @@
-﻿# Marmara Örme — üniversite projesi
+# Marmara Örme — üniversite projesi
 
 Üç sayfalı örme kumaş tanıtım sitesi: ana sayfa, dinamik katalog ve doğrulamalı iletişim formu.
 
@@ -30,24 +30,15 @@ Fetch API, tarayıcı güvenliği nedeniyle `index.html` dosyasına çift tıkla
 
 ## Git ve GitHub
 
-Bu teslim klasörüne henüz Git geçmişi eklenmedi. Git kurulu bilgisayarda PowerShell'i proje klasöründe açıp şunları çalıştır:
+Kaynak kodunun public GitHub deposu: https://github.com/fuatklc/marmara-orme-projesi
+
+Projeyi bilgisayarına almak için:
 
 ```powershell
-git init
-git add .
-git commit -m "Web projesinin ilk sürümünü ekle"
+git clone https://github.com/fuatklc/marmara-orme-projesi.git
 ```
 
-GitHub'da boş bir repo oluşturduktan sonra GitHub'ın gösterdiği repo adresini kullan:
-
-```powershell
-git branch -M main
-git remote add origin <GitHub-repo-adresi>
-git push -u origin main
-```
-
-`<GitHub-repo-adresi>` kısmını kendi repo adresinle değiştir. Sunumda GitHub bağlantısını ve commit geçmişini göster.
-
+Yaptığın değişiklikleri GitHub'a göndermek için proje klasöründe `git add .`, `git commit -m "Açıklayıcı değişiklik mesajı"` ve `git push` komutlarını kullan.
 ## Proje verileri
 
 Bu proje eğitim amaçlı bir örnektir. Firma adı, iletişim adresi, ürün teknik değerleri ve süreç açıklamalarını kendi projenin gerçek bilgilerine göre düzenle. Form verileri bir sunucuya gönderilmez; e-posta uygulamasında taslak açılır.
@@ -55,5 +46,5 @@ Bu proje eğitim amaçlı bir örnektir. Firma adı, iletişim adresi, ürün te
 
 ## Ekran kaydı
 
-Sunum kaydı, 25 MiB tarayıcı yükleme sınırını aştığı için GitHub deposuna eklenmedi. Kayıt proje ZIP'inde duruyor; gerekiyorsa ders platformuna ayrıca yükle.
+Ekran Kaydı klasöründeki sunum videosu da proje dosyalarıyla birlikte depoda bulunur.
 
