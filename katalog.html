@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marmara Örme örme kumaş kataloğu, teknik özellikleri ve karşılaştırma tablosu.">
+    <title>Kumaş Kataloğu | Marmara Örme</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#icerik">Ana içeriğe geç</a>
+
+    <div class="ust-bilgi">
+        <div class="container">
+            <span>İSTANBUL · ÖRME KUMAŞ VE TEKSTİL ÇÖZÜMLERİ</span>
+            <span>İletişim: info@marmaraorme.com</span>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-icerik">
+            <a href="index.html" class="logo">
+                <span class="logo-kutu">M</span>
+                <div>
+                    MARMARA ÖRME
+                    <span class="logo-alt">TEKSTİL & KUMAŞ</span>
+                </div>
+            </a>
+
+            <button class="mobil-menu-btn" type="button" aria-label="Menüyü aç" aria-controls="menuLinkleri" aria-expanded="false">☰</button>
+
+            <nav class="menu-linkleri" id="menuLinkleri" aria-label="Ana gezinme">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="katalog.html" class="aktif-sayfa">Kumaş Kataloğu</a>
+                <a href="index.html#hesapla">Metraj Hesapla</a>
+                <a href="iletisim.html">İletişim</a>
+            </nav>
+
+            <a href="iletisim.html" class="btn nav-sag-btn">Teklif & İletişim</a>
+        </div>
+    </header>
+
+    <main id="icerik">
+        <section class="bolum">
+            <div class="container">
+                <div class="bolum-baslik">
+                    <div>
+                        <span class="etiket etiket-koyu">DOKU VE TEKNİK ÖZELLİK</span>
+                        <h1>Koleksiyondan seçkiler</h1>
+                    </div>
+                    <p>Kumaş türlerine göre filtreleme yapabilir ve ilgilendiğiniz kumaşları projenize ekleyerek iletişim sayfasından teklif isteyebilirsiniz.</p>
+                </div>
+
+                <div class="filtreler" id="filtreAlani">
+                    <button class="filtre-btn aktif" data-kategori="all">Tüm Kumaşlar</button>
+                    <button class="filtre-btn" data-kategori="Süprem">Süprem</button>
+                    <button class="filtre-btn" data-kategori="Üç iplik">Üç İplik</button>
+                    <button class="filtre-btn" data-kategori="Ribana">Ribana</button>
+                    <button class="filtre-btn" data-kategori="İnterlok">İnterlok</button>
+                    <button class="filtre-btn" data-kategori="Pike">Pike</button>
+                </div>
+
+                <p id="katalogDurum" class="durum-mesaji" role="status" aria-live="polite" hidden></p>
+                <div class="urun-grid" id="urunListesi" aria-live="polite"></div>
+                <section class="teknik-tablo-bolumu" aria-labelledby="teknikTabloBaslik">
+                    <h2 id="teknikTabloBaslik">Teknik özellik karşılaştırması</h2>
+                    <div class="tablo-kaydir">
+                        <table class="teknik-tablo">
+                            <caption>Kumaşların kategori, açıklama, gramaj ve en bilgileri</caption>
+                            <thead><tr><th scope="col">Ürün</th><th scope="col">Kategori</th><th scope="col">Doku / içerik</th><th scope="col">Gramaj</th><th scope="col">En</th></tr></thead>
+                            <tbody id="teknikTabloGovde"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div><strong>MARMARA ÖRME</strong> · Örme Kumaş & Tekstil Çözümleri</div>
+            <div>© <span id="yil"></span> Tüm Hakları Saklıdır.</div>
+        </div>
+    </footer>
+
+    <a href="iletisim.html" class="btn yuzen-sepet">
+        Seçtiklerim <span class="sepet-sayi" id="sepetSayac">0</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+

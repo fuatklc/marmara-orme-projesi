@@ -1,0 +1,174 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marmara Örme kurumsal tanıtım, örme kumaş üretim yaklaşımı ve metraj hesaplayıcısı.">
+    <title>Marmara Örme | Örme Kumaş & Tekstil Çözümleri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#icerik">Ana içeriğe geç</a>
+
+    <div class="ust-bilgi">
+        <div class="container">
+            <span>İSTANBUL · ÖRME KUMAŞ VE TEKSTİL ÇÖZÜMLERİ</span>
+            <span>İletişim: info@marmaraorme.com</span>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-icerik">
+            <a href="index.html" class="logo">
+                <span class="logo-kutu">M</span>
+                <div>
+                    MARMARA ÖRME
+                    <span class="logo-alt">TEKSTİL & KUMAŞ</span>
+                </div>
+            </a>
+
+            <button class="mobil-menu-btn" type="button" aria-label="Menüyü aç" aria-controls="menuLinkleri" aria-expanded="false">☰</button>
+
+            <nav class="menu-linkleri" id="menuLinkleri" aria-label="Ana gezinme">
+                <a href="index.html" class="aktif-sayfa">Ana Sayfa</a>
+                <a href="katalog.html">Kumaş Kataloğu</a>
+                <a href="#hesapla">Metraj Hesapla</a>
+                <a href="iletisim.html">İletişim</a>
+            </nav>
+
+            <a href="iletisim.html" class="btn nav-sag-btn">Teklif & İletişim</a>
+        </div>
+    </header>
+
+    <main id="icerik">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <span class="etiket">ÖRME KUMAŞTA YENİ BİR DOKUNUŞ</span>
+                    <h1>İyi kumaş,<br>iyi fikirle başlar.</h1>
+                    <p>Günlük giyimden özel koleksiyonlara, farklı ihtiyaçlara göre tasarlanmış örme kumaşları keşfedin. Doğru doku, doğru gramaj ve güven veren üretim yaklaşımı.</p>
+                    <div class="hero-butonlar">
+                        <a href="katalog.html" class="btn btn-acik">Kataloğu İncele</a>
+                        <a href="#surec" class="btn btn-cerceve">Nasıl Çalışıyoruz?</a>
+                    </div>
+                    <div class="hero-not">
+                        <span style="color: #d7f26c; font-size: 20px;">✦</span>
+                        <span><strong>Her proje kendine özgü.</strong> İhtiyacınıza göre kumaş seçimi ve üretim planı.</span>
+                    </div>
+                </div>
+
+                <div class="hero-gorsel-kutu">
+                    <img src="images/hero-kumas.jpg" alt="Marmara Örme kumaş dokusu">
+                    <div class="gorsel-etiket">
+                        <strong>Doğal doku.</strong>
+                        Zamansız tasarımlar için kaliteli örgü.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="ozellik-seridi">
+            <div class="container ozellik-grid">
+                <div class="ozellik-item">
+                    <strong>Farklı Örgü Grupları</strong>
+                    İhtiyaca göre geniş koleksiyon
+                </div>
+                <div class="ozellik-item">
+                    <strong>Teknik Ürün Bilgisi</strong>
+                    Net gramaj ve kumaş eni seçenekleri
+                </div>
+                <div class="ozellik-item">
+                    <strong>Esnek Üretim Yaklaşımı</strong>
+                    Projeye özel adet ve numune desteği
+                </div>
+                <div class="ozellik-item">
+                    <strong>Fikirden Numuneye</strong>
+                    Adım adım birlikte planlama
+                </div>
+            </div>
+        </div>
+
+        <section class="hesapla-bolumu" id="hesapla">
+            <div class="container hesapla-grid">
+                <div>
+                    <span class="etiket etiket-koyu">HIZLI HESAPLAMA</span>
+                    <h2>Yaklaşık metrajı<br>hemen görün.</h2>
+                    <p>Gramaj, kumaş eni ve toplam kilogram değerlerini girerek elinize geçecek ortalama metre uzunluğunu hesaplayabilirsiniz.</p>
+                </div>
+
+                <div class="hesapla-kutu">
+                    <div class="input-grup">
+                        <label for="gramaj">Gramaj (g/m²)</label>
+                        <input type="number" id="gramaj" value="180" min="1">
+                    </div>
+                    <div class="input-grup">
+                        <label for="en">Kumaş Eni (cm)</label>
+                        <input type="number" id="en" value="180" min="1">
+                    </div>
+                    <div class="input-grup">
+                        <label for="kilo">Ağırlık (kg)</label>
+                        <input type="number" id="kilo" value="25" min="0.1" step="0.1">
+                    </div>
+                    <div class="sonuc-kutusu">
+                        <span>Tahmini kumaş uzunluğu:</span>
+                        <strong id="sonucMetre">77,16 m</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bolum surec-bolumu" id="surec">
+            <div class="container">
+                <div class="bolum-baslik">
+                    <div>
+                        <span class="etiket">BİRLİKTE İLERLEYEN SÜREÇ</span>
+                        <h2>Fikirden kumaşa, üç adım.</h2>
+                    </div>
+                    <p>Sipariş ve numune sürecimizi karmaşadan uzak, şeffaf ve planlı bir şekilde yürütüyoruz.</p>
+                </div>
+
+                <div class="adimlar-grid">
+                    <div class="adim-kart">
+                        <span class="adim-no">01</span>
+                        <h3>İhtiyacı Anlayalım</h3>
+                        <p>Kullanım alanı, hedeflenen tuşe ve teknik beklentileri birlikte netleştiririz.</p>
+                    </div>
+                    <div class="adim-kart">
+                        <span class="adim-no">02</span>
+                        <h3>Doğru Yapıyı Seçelim</h3>
+                        <p>Örgü tipi, iplik içeriği ve gramaj alternatiflerini projenin amacına göre belirleriz.</p>
+                    </div>
+                    <div class="adim-kart">
+                        <span class="adim-no">03</span>
+                        <h3>Numuneyle Doğrulayalım</h3>
+                        <p>Hazırlanan numune ve geri bildirimler üzerinden seri üretim öncesi son kontrolleri yaparız.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 36px; text-align: center;">
+                    <img src="media/uretim-tanitim-banner.svg" alt="Örme kumaş üretim hattını anlatan çizim" style="max-width: 100%; border-radius: 14px; border: 1px solid rgba(255,255,255,0.15);">
+                    <div class="sesli-tanitim"><label for="tanitimSesi">Üretim tanıtım ses kaydı</label><audio id="tanitimSesi" controls preload="none"><source src="media/tanitim-jingle.wav" type="audio/wav">Tarayıcınız ses çalmayı desteklemiyor.</audio></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div><strong>MARMARA ÖRME</strong> · Örme Kumaş & Tekstil Çözümleri</div>
+            <div>© <span id="yil"></span> Tüm Hakları Saklıdır.</div>
+        </div>
+    </footer>
+
+    <a href="iletisim.html" class="btn yuzen-sepet">
+        Seçtiklerim <span class="sepet-sayi" id="sepetSayac">0</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

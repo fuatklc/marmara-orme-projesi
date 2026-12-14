@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marmara Örme kumaş projeleri için iletişim ve teklif formu.">
+    <title>İletişim & Teklif | Marmara Örme</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#icerik">Ana içeriğe geç</a>
+
+    <div class="ust-bilgi">
+        <div class="container">
+            <span>İSTANBUL · ÖRME KUMAŞ VE TEKSTİL ÇÖZÜMLERİ</span>
+            <span>İletişim: info@marmaraorme.com</span>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-icerik">
+            <a href="index.html" class="logo">
+                <span class="logo-kutu">M</span>
+                <div>
+                    MARMARA ÖRME
+                    <span class="logo-alt">TEKSTİL & KUMAŞ</span>
+                </div>
+            </a>
+
+            <button class="mobil-menu-btn" type="button" aria-label="Menüyü aç" aria-controls="menuLinkleri" aria-expanded="false">☰</button>
+
+            <nav class="menu-linkleri" id="menuLinkleri" aria-label="Ana gezinme">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="katalog.html">Kumaş Kataloğu</a>
+                <a href="index.html#hesapla">Metraj Hesapla</a>
+                <a href="iletisim.html" class="aktif-sayfa">İletişim</a>
+            </nav>
+
+            <a href="iletisim.html" class="btn nav-sag-btn">Teklif & İletişim</a>
+        </div>
+    </header>
+
+    <main id="icerik">
+        <section class="bolum">
+            <div class="container iletisim-grid">
+                <div>
+                    <span class="etiket etiket-koyu">BİZE ULAŞIN</span>
+                    <h1>Bir sonraki fikriniz kumaşla başlasın.</h1>
+                    <p class="iletisim-aciklama">İhtiyacınızı ve projenizi kısaca anlatın. Katalogdan seçtiğiniz kumaşlar mesajınıza otomatik olarak eklenir.</p>
+                    <div class="secili-urun-ozeti" id="secilenKumaslarOzeti"></div>
+                    <p class="form-not">Başakşehir / İstanbul — İkitelli Organize Sanayi Bölgesi</p>
+                </div>
+
+                <form class="form-kart" id="iletisimFormu" novalidate>
+                    <p class="zorunlu-bilgi">Yıldız (*) ile işaretli alanlar zorunludur.</p>
+
+                    <div class="form-ic-grid">
+                        <div class="input-grup tam-genislik">
+                            <label for="adSoyad">Adınız ve Soyadınız *</label>
+                            <input type="text" id="adSoyad" autocomplete="name" required placeholder="Örn: Ahmet Yılmaz">
+                        </div>
+
+                        <div class="input-grup">
+                            <label for="telefon">Telefon Numaranız *</label>
+                            <input type="tel" id="telefon" autocomplete="tel" required placeholder="05XX XXX XX XX">
+                        </div>
+
+                        <div class="input-grup">
+                            <label for="eposta">E-Posta Adresiniz *</label>
+                            <input type="email" id="eposta" autocomplete="email" required placeholder="ad@firma.com">
+                        </div>
+
+                        <div class="input-grup">
+                            <label for="kurum">Firma / Kurum Adı</label>
+                            <input type="text" id="kurum" placeholder="Firma veya okul adı">
+                        </div>
+
+                        <div class="input-grup">
+                            <label for="konu">Talep Konusu *</label>
+                            <select id="konu">
+                                <option value="Kumaş Bilgisi">Kumaş Bilgisi</option>
+                                <option value="Numune / Kartela Talebi">Numune / Kartela Talebi</option>
+                                <option value="Toplu Sipariş Teklifi">Toplu Sipariş Teklifi</option>
+                                <option value="Özel Üretim / Fason">Özel Üretim / Fason</option>
+                            </select>
+                        </div>
+
+                        <div class="input-grup tam-genislik">
+                            <label for="mesaj">Mesajınız veya Kumaş Notu</label>
+                            <textarea id="mesaj" rows="4" placeholder="İstediğiniz gramaj, renk, tahmini kg veya proje detayları..."></textarea>
+                        </div>
+
+                        <div class="tam-genislik">
+                            <label class="onay-satiri">
+                                <input type="checkbox" id="onayKutusu" required>
+                                <span>İletişim bilgilerimin talep yanıtı için işlenmesine onay veriyorum. *</span>
+                            </label>
+                        </div>
+
+                        <div class="tam-genislik">
+                            <button type="submit" class="btn gonder-btn">Talebi Gönder</button>
+                        </div>
+                    </div>
+
+                    <div class="uyari-kutusu" id="uyariKutusu" role="alert" aria-live="assertive" tabindex="-1" hidden></div>
+                    <div class="basari-kutusu" id="basariKutusu" role="status" aria-live="polite" tabindex="-1" hidden></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div><strong>MARMARA ÖRME</strong> · Örme Kumaş & Tekstil Çözümleri</div>
+            <div>© <span id="yil"></span> Tüm Hakları Saklıdır.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

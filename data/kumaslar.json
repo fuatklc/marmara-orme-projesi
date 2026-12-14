@@ -1,0 +1,10 @@
+﻿[
+  {"kod":"MRM-101","ad":"Penye Süprem","kategori":"Süprem","ozellik":"%100 pamuk · yumuşak yüzey","gramaj":160,"en":"180 cm","resim":"images/penye-suprem.jpg"},
+  {"kod":"MRM-108","ad":"Likralı Süprem","kategori":"Süprem","ozellik":"Pamuk / elastan karışımı","gramaj":220,"en":"185 cm","resim":"images/likrali-suprem.jpg"},
+  {"kod":"MRM-201","ad":"Şardonlu Üç İplik","kategori":"Üç iplik","ozellik":"Tok yapı · sıcak tutan yüzey","gramaj":330,"en":"190 cm","resim":"images/sardonlu-uc-iplik.jpg"},
+  {"kod":"MRM-204","ad":"Klasik Üç İplik","kategori":"Üç iplik","ozellik":"Günlük giyim için dengeli yapı","gramaj":300,"en":"185 cm","resim":"images/klasik-uc-iplik.jpg"},
+  {"kod":"MRM-302","ad":"Likralı Ribana","kategori":"Ribana","ozellik":"Esnek yapı · manşet ve yaka","gramaj":250,"en":"145 cm tüp","resim":"images/likrali-ribana.jpg"},
+  {"kod":"MRM-309","ad":"Fitilli Ribana","kategori":"Ribana","ozellik":"Belirgin fitil dokusu","gramaj":190,"en":"155 cm","resim":"images/fitilli-ribana.jpg"},
+  {"kod":"MRM-401","ad":"Çift Plaka İnterlok","kategori":"İnterlok","ozellik":"Düzgün yüzey · tok tutum","gramaj":215,"en":"175 cm","resim":"images/cift-plaka-interlok.jpg"},
+  {"kod":"MRM-501","ad":"Pike Örgü","kategori":"Pike","ozellik":"Dokulu yüzey · nefes alan yapı","gramaj":220,"en":"185 cm","resim":"images/pike-orgu.jpg"}
+]

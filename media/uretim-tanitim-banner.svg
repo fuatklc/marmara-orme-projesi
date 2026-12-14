@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
+  <rect width="800" height="320" rx="16" fill="#184c41"/>
+  <circle cx="110" cy="160" r="62" fill="#d7f26c" opacity="0.18"/>
+  <circle cx="110" cy="160" r="42" fill="#d7f26c"/>
+  <text x="110" y="172" font-family="Georgia, serif" font-size="38" fill="#162623" text-anchor="middle">M</text>
+  <text x="190" y="135" font-family="Georgia, serif" font-size="34" fill="#ffffff">Marmara Örme Üretim Hattı</text>
+  <text x="190" y="172" font-family="Arial, sans-serif" font-size="16" fill="#d2e2da">Süprem · Üç İplik · Ribana · İnterlok Çözümleri</text>
+  <rect x="190" y="198" width="220" height="34" rx="17" fill="#d7f26c"/>
+  <text x="300" y="220" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#162623" text-anchor="middle">İSTANBUL / İKİTELLİ OSB</text>
+</svg>
